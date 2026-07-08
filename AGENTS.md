@@ -6,7 +6,7 @@ This repo teaches AI coding agents (Cursor, Claude Code, Aider, Codex, Windsurf,
 - Method: `POST`
 - URL: `https://roxyapi.com/api/v2/biorhythm/daily`
 - Auth: `X-API-Key` header
-- Domain: `biorhythm` (one of 12 in the RoxyAPI catalog)
+- Domain: `biorhythm` (one of 12+ in the RoxyAPI catalog)
 - Operation ID: `getDailyBiorhythm` matches the SDK method name in camelCase
 - MCP tool: `post_biorhythm_daily` on `https://roxyapi.com/mcp/biorhythm`
 
